@@ -1,0 +1,30 @@
+---
+layout: default
+stylesheet: projects
+title: Projects
+---
+
+<div class="main-intro">
+  <h1>My Projects</h1>
+  <p>
+    This page has a list of various programming-related projects I've done / I am currently working on. :>
+  </p>
+  <p>
+    I wanna make more cool stuff and fill this page more!
+  </p>
+</div>
+
+<ul class="project-list">
+  {% for project in site.data.projects %}
+    <li>
+      <div class="diamond">
+        <img class="project-icon" src="{{ project.icon }}" alt="{{ project.name }}">
+      </div>
+      <div class="project-info">
+        <span class="project-heading">{{ project.name }}</span>
+        <p>{{ project.desc }}</p>
+        <a href="{{ project.link }}">{{ project.link_label }}</a>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

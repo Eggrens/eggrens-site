@@ -1,0 +1,57 @@
+<% content_for :title, "View: #{@art.title}" %>
+
+<% content_for :style do %>
+    <link href="/stylesheets/art.css" rel="stylesheet" type="text/css">
+<% end %>
+
+<%= back_gallery_link %>
+
+<h2>Viewing Art:</h2>
+
+<%= erb :_messages %>
+
+<div>
+    <dl>
+        <dt>Title:</dt>
+        <dd><%= @art.title %></dd>
+        <dt>Date:</dt>
+        <dd><%= @art.date %></dd>
+        <dt>Tags:</dt>
+        <dd><%= @art.tags %></dd>
+        <dt>Thumbnail:</dt>
+        <dd>
+            <% if @art.thumbnail != "" %>
+                <%= thumb_embed @art.thumbnail %>
+            <% else %>
+                <img class='art-thumb' src='/no-images.png' />
+            <% end %>
+        </dd>
+        <dt>Images:</dt>
+        <dd>
+            <% if @art.images.any? %>
+                <table>
+                    <tr>
+                        <th>File</th>
+                        <th>Type &lpar;image,anim&rpar;</th>
+                        <th>Caption</th>
+                    </tr>
+                    <% @art.images.each do |i| %>
+                        <tr>
+                            <td><%= img_embed "img", i[:file] %> <%= i[:file] %></td>
+                            <td><%= i[:type] %></td>
+                            <td><%= i[:caption] == '' ? 'No caption' : i[:caption] %></td>
+                        </tr>
+                    <% end %>
+                </table>
+            <% else %>
+                None
+            <% end %>
+        </dd>
+    </dl>
+    <div class="show-link-container">
+        <div class="art-links">
+            <%= edit_art_link(@art.id) %>
+            <%= delete_art_button(@art.id) %>
+        </div>
+    </div>
+</div>

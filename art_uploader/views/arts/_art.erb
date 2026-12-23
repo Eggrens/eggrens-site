@@ -1,0 +1,16 @@
+<div class="art-container">
+    <% if art.images.any? %>
+        <%= img_embed "thumb", art.thumbnail %>
+    <% else %>
+        <img class='art-image' src='/no-images.png' />
+    <% end %>
+    <span class="art-title"><%= art.title %></span>
+    <span>&lbrack;<%= art.images.length %>&rbrack;</span>
+    <span><%= art.date %></span>
+    <span><%= art.tags %></span>
+    <div class="art-links partial-links">
+        <%= view_art_link(art.id) %>
+        <%= edit_art_link(art.id) %>
+        <%= delete_art_button(art.id) %>
+    </div>
+</div>

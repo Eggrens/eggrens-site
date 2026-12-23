@@ -1,0 +1,4 @@
+destination: ./_out
+
+collections:
+  - update_logs

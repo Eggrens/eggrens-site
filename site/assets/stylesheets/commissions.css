@@ -1,0 +1,56 @@
+@import "main.css";
+
+.notes {
+    margin: auto;
+    width: 90%;
+    border-radius: 5px;
+    padding: 20px;
+    border: 1px solid var(--tertiary);
+    background-color: var(--primary);
+}
+
+em {
+    color: var(--link);
+}
+
+.commission-status {
+    width: fit-content;
+    margin: auto;
+    font-size: 16pt;
+}
+
+.closed {
+    color: red;
+}
+
+.open {
+    color: green;
+}
+
+.artwork-info {
+    padding: 20px;
+}
+
+.example-list {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 650px;
+}
+
+.example-container {
+    height: 300px;
+    margin: 10px;
+}
+
+.example {
+    height: 100%;
+    border-radius: 5px;
+    border: 1px solid var(--tertiary);
+}
+
+.comm-description {
+    width: 75%;
+    margin: auto;
+}

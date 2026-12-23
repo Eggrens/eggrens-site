@@ -1,0 +1,69 @@
+---
+layout: default
+stylesheet: gallery
+title: Art Gallery
+---
+<div class="main-intro">
+  <h1>Art Gallery</h1>
+  <p>
+    Welcome to my art gallery! Have a look around...
+  </p>
+  <p>
+    Click on an artwork to view its contents in full resolution. An artwork with a number means it has multiple images associated with it.
+  </p>
+</div>
+
+<div id="gallery-last-updated">
+  Gallery last updated: {{ site.data.gallery.updated | date_to_string }}
+</div>
+
+<div class="gallery">
+  <span class="command">
+    > art-gallery list
+  </span>
+  <div class="artwork-container">
+    {% assign arts = site.data.gallery.arts | sort: "date" %}
+    {% for art in arts reversed %}
+      <div class="artwork clickable" data-art="{{ art | jsonify | escape_once }}">
+        <img class="thumb" src="/assets/images/gallery/thumbnails/{{ art.id }}.jpg" title="{{ art.title }}" />
+        <div class="info">
+            <table class="date-and-num">
+                <td class="date">{{ art.date }}</td>
+                {% if art.images.size > 1 %}
+                  <td class="num">{{ art.images.size }}</td>
+                {% endif %}
+            </table>
+            <div class="title-and-tags">
+                <p class="title">{{ art.title }}</p>
+                <p class="tags">{{ art.tags }}</p>
+            </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+  <span class="command" id="cursorBlink">
+    >_
+  </span>
+</div>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="close" class="close fr clickable">&times;</span><br />
+    <div class="modal-container">
+      <a id="modal-link" class="modal-link" target="_blank"></a>
+      <div id="modal-buttons" class="clearfix">
+        <button id="prev" class="carousel-button fl">&lt;&lt;</button>
+        <button id="next" class="carousel-button fr">&gt;&gt;</button>
+      </div>
+      <div class="modal-details">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-caption" class="modal-caption"></p>
+        <p id="modal-date" class="modal-date"></p>
+        <p id="modal-tags" class="modal-tags"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="/assets/scripts/gallery.js"></script>
+<script src="/assets/scripts/cursorblink.js"></script>

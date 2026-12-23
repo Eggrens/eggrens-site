@@ -1,0 +1,32 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Log</title>
+    <link href="/assets/stylesheets/update_log.css" rel="stylesheet" type="text/css" media="all" />
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <script type="module" src="/assets/scripts/cursorblink.js"></script>
+</head>
+<body>
+    <div class="content">
+        <span>
+            > updatelogs list
+        </span>
+
+        {% for log in site.update_logs reversed %}
+            <article>
+                <h2 class="log-title">{{ log.title }}</h2>
+                <span class="log-date">{{ log.date | date_to_string }}</span>
+                <p>{{ log.content }}</p>
+            </article>
+        {% endfor %}
+
+        <span id="cursorBlink">
+            >_
+        </span>
+    </div>
+</body>
+</html>

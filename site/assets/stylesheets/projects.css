@@ -1,0 +1,38 @@
+@import "main.css";
+
+.diamond {
+    background-color: var(--primary);
+    height: 100px;
+    width: 100px;
+    transform: rotate(45deg);
+}
+
+.project-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.project-list li {
+    margin: 50px;
+    display: flex;
+    gap: 50px;
+    height: fit-content;
+    align-items: start;
+}
+
+.project-info {
+    width: fit-content;
+}
+
+.project-icon {
+    transform: rotate(-45deg);
+    height: 92px;
+    width: 92px;
+    vertical-align: top;
+    border: 2px solid var(--tertiary);
+    border-radius: 5px;
+}
+
+.project-heading {
+    font-size: 16pt;
+}

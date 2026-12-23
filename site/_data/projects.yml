@@ -1,0 +1,23 @@
+- name: crow-bot.py
+  icon: /assets/images/projects/crow-bot.png
+  link: https://github.com/Eggrens/crow-bot.py
+  link_label: GitHub
+  desc: A Python-based Discord bot for playing local mp3/wav/flac files in voice channel with simple playback controls and queuing.
+
+- name: fommy-bot
+  icon: /assets/images/projects/fommy-bot.jpg
+  link: https://github.com/Eggrens/fommy-bot
+  link_label: GitHub
+  desc: A Python-based Discord bot to fetch random images of animals and post in text channels, using the <a href="https://tinyfox.dev/">TinyFox API</a>.
+
+- name: sounddata-spec
+  icon: /assets/images/projects/sims2.png
+  link: https://github.com/Eggrens/sounddata-spec
+  link_label: GitHub
+  desc: An informal specification of the unusual sound data format used in Nintendo DS games made by Amaze Entertainment (such as The Sims 2 DS and The Urbz DS), along with some tools to extract audio and songs from these games.
+
+- name: BTD6 Monkey Team Generator
+  icon: /assets/images/projects/BTD6_app_icon.png
+  link: /other/monkey_team_generator.html
+  link_label: Go To
+  desc: A little tool to generate Monkey Teams for BTD6. It's on this very website!

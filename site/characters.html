@@ -1,0 +1,134 @@
+---
+layout: default
+stylesheet: characters
+title: My Characters
+---
+<div class="main-intro">
+  <h1>My Characters</h1>
+  <p>
+    Below you can find all of my original characters. Click on a character's icon in the top window,
+    and the character's information will be displayed in the bottom window.
+  </p>
+  <p>
+    Some characters are currently works in progress.
+  </p>
+  <p>
+    At the bottom of the page, you can find information about each "universe" my characters belong to :>
+  </p>
+</div>
+
+<div class="character-select">
+  <dl class="characters">
+    <dd class="command">> characters list</dd>
+    <dt>--------------------------------------------- sonas --------------------------------------------</dt>
+    <dd>
+      {% for oc in site.data.characters.sonas %}
+        <img
+        class="icon clickable" src="/assets/images/characters/icons/{{ oc.short }}.png"
+        name="{{ oc.short }}" alt="{{ oc.name }}" title="{{ oc.name }}"
+        data-oc="{{ oc | jsonify | escape_once }}"
+        >
+      {% endfor %}
+    </dd>
+    <dt>-------------------------------------- untitled universe --------------------------------------</dt>
+    <dd>
+      {% for oc in site.data.characters.untitled_universe %}
+        <img
+        class="icon clickable" src="/assets/images/characters/icons/{{ oc.short }}.png"
+        name="{{ oc.short }}" alt="{{ oc.name }}" title="{{ oc.name }}"
+        data-oc="{{ oc | jsonify | escape_once }}"
+        >
+      {% endfor %}
+    </dd>
+    <dt>----------------------------------------- lynnae ridge ----------------------------------------</dt>
+    <dd>
+      {% for oc in site.data.characters.lynnae_ridge %}
+        <img
+        class="icon clickable" src="/assets/images/characters/icons/{{ oc.short }}.png"
+        name="{{ oc.short }}" alt="{{ oc.name }}" title="{{ oc.name }}"
+        data-oc="{{ oc | jsonify | escape_once }}"
+        >
+      {% endfor %}
+    </dd>
+    <dt>-----------------------------------------------------------------------------------------------</dt>
+    <dd class="command" id="cursorBlink">>_</dd>
+  </dl>
+</div>
+
+<div class="character-info">
+  <div class="character-data clearfix">
+    <div class="character-details fl">
+      <span id="name">SELECT A CHARACTER</span>
+      <table>
+        <tr>
+          <td><em>Species</em></td>
+          <td><em>Pronouns</em></td>
+          <td><em>Gender</em></td>
+        </tr>
+        <tr>
+          <td id="species">...</td>
+          <td id="pronouns">...</td>
+          <td id="gender">...</td>
+        </tr>
+        <tr>
+          <td><em>Age</em></td>
+          <td><em>Height</em></td>
+          <td><em>Smells like</em></td>
+        </tr>
+        <tr>
+          <td id="age">...</td>
+          <td id="height">...</td>
+          <td id="smell">...</td>
+        </tr>
+      </table>
+    </div>
+    <div class="fr">
+      <ul id="character-flags" class="character-flags fl">
+        <li><img class="flag" src="/assets/images/characters/flags/unknown-flag.png" alt="unknown" title="unknown"></li>
+      </ul>
+      <img class="character-portrait" id="portrait" src="/assets/images/characters/portraits/no-character.jpg" alt="No Character" title="No Character">
+    </div>
+  </div>
+  <div class="clearfix">
+    <div class="character-bio fl">
+      <span style="font-size: 20pt; font-weight: bold;">BIO</span>
+      <p id="bio" style="white-space: pre-wrap;">...</p>
+    </div>
+    <div class="fr" style="width: 200px;">
+      <img id="display-icon" src="/assets/images/none.gif" alt="none" style="width: 150px; margin: auto; display: block;">
+    </div>
+  </div>
+</div>
+
+<div class="universe-info">
+  <section>
+    <center><h2>UNIVERSE INFO</h2></center>
+    <h3>Sonas</h3>
+    <p>
+      My fursonas don't belong to any universe, i.e. they don't really have lore attached to them. They're just me, after all. They can still interact with characters from other universes / properties / whatever, of course.
+    </p>
+    <h3>Untitled Universe</h3>
+    <p>
+      This universe is untitled obviously, and I kinda like that. This is where most of my OCs live. It pretty much takes place in present-day Earth, except anthro animals exist!
+      A major difference with this universe is that LGBTQ folk are accepted worldwide, and have been for quite some time. This in turn means that gender-affirming care is easier to access and is much more advanced than the real world.
+      Some extinct species and fictional species also exist in this universe (e.g. dinosaurs, dragons, protogens, synths).
+    </p>
+    <h3>Lynnae Ridge</h3>
+    <p>
+      This is an old universe I started when I was just getting into the furry subculture. Some of the first furry characters I drew belong to this universe.
+      The idea of the universe has shifted over time, and it's not something I'm focusing on currently. Originally it was named "/'t&#643;&#633;&aelig;&#643;/"
+      (pronounced "trash"), and it was gonna be like a serious cartoon or something about characters whose species are ones considered to be pests, or "trash animals", living in the big city. <br><br>
+    </p>
+    <p>
+      Currently I've envisioned the universe as being for a game of some sort, with the same characters and a serious story, set in a Canadian city named "Lynnae Ridge". It would be about a group of 5 teens investigating the disappearance of a friend,
+      who was presumed to be dead after falling down the city's waterfall. They'd unravel clues that point towards a scientific organization residing in the city, which does perfectly normal research on the outside,
+      but is harboring a dark secret with police & government involvement.
+      I'd want the game to mainly be an Ape Escape-like platformer, with a similar control scheme and different gadgets to use. I've also thought about having different gameplay styles depending on the level/character you're playing,
+      such as like Sonic Riders-style racing gameplay, or a level where you have to do some high-speed rocket jumping, etc.
+      I have no game dev experience, so I am not pursuing this project right now lol. But it would be cool to make if I ever get into game dev!
+    </p>
+  </section>
+</div>
+
+<script src="/assets/scripts/cursorblink.js"></script>
+<script src="/assets/scripts/character-info.js"></script>

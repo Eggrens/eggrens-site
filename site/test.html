@@ -1,0 +1,29 @@
+---
+layout: default
+stylesheet: index
+title: arrgrgh
+---
+{% comment %} {% for item in site.data.gallery.arts reversed %}
+    <div data-artwork='{{ item | jsonify | escape_once }}'>
+        <p>{{ item.title }}</p>
+    </div>
+{% endfor %} {% endcomment %}
+
+{% comment %} {% for char in site.data.characters %}
+    <div data-character="{{ char | jsonify | escape_once }}">
+        <p>{{ char.name }}</p>
+        <p>Short: {{ char.short }}</p>
+    </div>
+{% endfor %} {% endcomment %}
+
+<div data-monkeys="{{ site.data.monkeys | jsonify | escape_once }}">
+    my monkeys
+</div>
+
+<div>
+    {% for log in site.update_logs %}
+        <p>{{ log.title }}</p>
+        <p>{{ log.date | date_to_string }}</p>
+        <p>{{ log.content }}</p>
+    {% endfor %}
+</div>

@@ -1,0 +1,5 @@
+site/_out
+site/.jekyll-cache
+site/assets/images/gallery/art/*.png
+site/assets/images/gallery/art/*.webp
+site/assets/images/gallery/thumbnails/*.jpg

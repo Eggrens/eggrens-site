@@ -1,0 +1,73 @@
+<% content_for :title, "Edit: #{@art.title}" %>
+
+<% content_for :style do %>
+    <link href="/stylesheets/edit.css" rel="stylesheet" type="text/css">
+<% end %>
+
+<% content_for :script do %>
+    <script type="module" src="/javascript/Sortable.min.js"></script>
+    <script type="module" src="/javascript/create-form.js"></script>
+    <script type="module" src="/javascript/edit-form.js"></script>
+<% end %>
+
+<%= back_art_link(@art.id) %>
+
+<h2>Editing <%= @art.title %></h2>
+
+<%= erb :_messages %>
+
+<div class="forms">
+    <div class="form-div">
+        <form class="edit-art-form" method="post" action="/art/<%= @art.id %>/edit">
+            <div class="form-field">
+                <label for="title">Title:</label>
+                <input type="text" name="title" id="title" value="<%= @art.title %>">
+            </div>
+            <div class="form-field">
+                <label for="date">Date:</label>
+                <input type="date" name="date" id="date" value="<%= @art.date %>">
+            </div>
+            <div class="form-field">
+                <label for="tags">Tags:</label>
+                <input type="text" name="tags" id="tags" value="<%= @art.tags %>">
+            </div>
+            <p>Images:</p>
+            <div class="edit-image-container" id="edit-image-container">
+                <% if @art.images.any? %>
+                    <% @art.images.each_with_index do |img, i| %>
+                        <div class="image-container-item">
+                            <span class="image-handle">::</span>
+                            <div class="image-field">
+                                <%= img_embed "img", img[:file] %>
+                                <%= img[:file] %>
+                            </div>
+                            <div class="form-field">
+                                <input class="name-field" name="images[][name]" type="hidden" value="<%= img[:file] %>">
+                                <input name="images[][type]" type="hidden" value="<%= img[:type] %>">
+                                <label for="images[][caption]">Caption:</label>
+                                <input name="images[][caption]" type="text" value="<%= img[:caption] %>">
+                            </div>
+                            <button class="image-delete" type="button" data-art="<%= @art.id %>" data-filename="<%= img[:file] %>">Delete</button>
+                        </div>
+                    <% end %>
+                <% else %>
+                    <p>No images.</p>
+                <% end %>
+            </div>
+            <button type="submit" class="edit-submit">Save Art</button>
+        </form>
+    </div>
+    <div class="form-div">
+        <h2>Add Images to Art</h2>
+        <form class="add-art-form" method="post" action="/art/<%= @art.id %>/image-upload" enctype="multipart/form-data">
+            <div class="form-field">
+                <label class="file-label" for="file">Select Images &lpar;png, webp&rpar;</label>
+                <input type="file" name="file[]" id="file" multiple accept=".png,.webp">
+            </div>
+            <div class="image-container" id="image-container">
+                <p>No images selected.</p>
+            </div>
+            <button class="create-submit" type="submit">Add Images</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link href="/assets/stylesheets/{{ page.stylesheet }}.css" rel="stylesheet" type="text/css" media="all">
+    <script type="module" src="/assets/scripts/crow-attack.js"></script>
+    <script type="module" src="/assets/scripts/theme.js"></script>
+  </head>
+  <body>
+    {% include header.html %}
+    {% include links.html %}
+    {% include nav.html %}
+
+    <main id="main">
+      {{ content }}
+    </main>
+
+    <footer>
+      <img class="footer-image" src="/assets/images/neocities.png" alt="Hosted by Neocities">
+    </footer>
+  </body>
+</html>

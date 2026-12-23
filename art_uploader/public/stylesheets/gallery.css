@@ -1,0 +1,128 @@
+h1 {
+    color: mediumslateblue;
+    margin: auto;
+    font-size: xxx-large;
+}
+
+h2 {
+    margin: auto;
+}
+
+.site-icon {
+    width: 150px;
+    filter: drop-shadow(5px 5px lightblue);
+}
+
+.gallery-header {
+    font-size: large;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.arts {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.art-container {
+    display: flex;
+    font-size: 12px;
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: lightblue;
+    box-shadow: 5px 5px 10px mediumslateblue;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+}
+
+.art-image {
+    width: 180px;
+    display: block;
+    border-radius: 20px;
+}
+
+.art-title {
+    font-weight: bold;
+    color: mediumslateblue
+}
+
+.partial-links a:link {
+    color: blue;
+}
+
+.partial-links a:visited {
+    color: purple;
+}
+
+.partial-links a:hover {
+    color: rgb(0, 112, 116);
+}
+
+.partial-links a:active {
+    color: cyan;
+}
+
+span {
+    margin: 3px;
+}
+
+.gallery-buttons {
+    display: flex;
+    width: 40%;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: auto;
+}
+
+.gallery-button {
+    display: block;
+    width: 30%;
+    height: 2rem;
+    align-content: center;
+    border-radius: 20px;
+    border: none;
+    font-family: 'Hack';
+    font-size: large;
+}
+
+a.gallery-button {
+    text-decoration: none;
+    color: black;
+}
+
+.create-art {
+    background-color: lightblue;
+}
+
+.create-art:hover {
+    background-color: cyan;
+    cursor: pointer;
+}
+
+.save-gallery {
+    background-color: mediumslateblue;
+}
+
+.save-gallery:hover {
+    background-color: violet;
+    cursor: pointer;
+}
+
+#upload-gallery {
+    background-color: lightsalmon;
+}
+
+#upload-gallery:hover {
+    background-color: tomato;
+    cursor: pointer;
+}

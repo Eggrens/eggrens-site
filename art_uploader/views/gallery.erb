@@ -1,0 +1,30 @@
+<% content_for :title, "Gallery" %>
+
+<% content_for :style do %>
+    <link href="/stylesheets/gallery.css" rel="stylesheet" type="text/css">
+<% end %>
+
+<% content_for :script do %>
+    <script type="module" src="/javascript/upload-button.js"></script>
+<% end %>
+
+<div class="gallery-header">
+    <img class="site-icon" src="/ode-icon.png" alt="Icon">
+    <h1>Eggrens Art Gallery</h1>
+    <p>Last Updated: <%= @gallery.updated %></p>
+    <div class="gallery-buttons">
+        <a class="gallery-button create-art" href="/art/create">Create New Art</a>
+        <a class="gallery-button save-gallery" href="/save-gallery">Save Gallery</a>
+    </div>
+    <%= erb :_messages %>
+</div>
+
+<div class="arts">
+    <% if @gallery.arts.any? %>
+        <% @gallery.arts.sort_by(&:date).reverse_each do |a| %>
+            <%= erb :'arts/_art', locals: { art: a } %>
+        <% end %>
+    <% else %>
+        <p>No artwork.</p>
+    <% end %>
+</div>

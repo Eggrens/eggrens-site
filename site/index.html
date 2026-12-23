@@ -1,0 +1,130 @@
+---
+layout: default
+stylesheet: index
+title: Eggrens World
+---
+
+<div class="forum">
+    <div class="forum-info">
+        <img id="forum-portrait" class="portrait" src="/assets/images/characters/portraits/perry.jpg">
+        <dl class="user-details">
+            <dt class="username">Eggrens</dt>
+            <dd>Pronouns: he/him</dd>
+            <dd>Age: <span id="age">XX</span></dd>
+            <dd id="forum-species">Species: Canada jay</dd>
+            <dd>Location: My computer, Canada</dd>
+            <dd>Joined: 2004-09-08</dd>
+            <dd>
+                Power:
+                <div class="power-bar">
+                    100/100
+                </div>
+            </dd>
+            <dd>
+                <div>
+                    <img class="flag" src="/assets/images/characters/flags/canada-flag.png">
+                    <img class="flag" src="/assets/images/characters/flags/bi-flag.png">
+                </div>
+            </dd>
+        </dl>
+    </div>
+    <div class="forum-body">
+        <div class="forum-content" style="min-height: 350px;">
+            <section>
+                <h1>About Me!!</h1>
+                <p>
+                    Hi! I'm Jay, a bird/deer with multiple interests including:
+                </p>
+                <ul class="arrow-list">
+                    <li>computers & programming,</li>
+                    <li>drawing furry art,</li>
+                    <li>gaming,</li>
+                    <li>birds,</li>
+                    <li>languages,</li>
+                    <li>and more!</li>
+                </ul>
+                <p>
+                    Feel free to look around my site! You can find my art in the <a href="/gallery.html">Art Gallery</a> or on my
+                    <a href="https://bsky.app/profile/eggrens.bsky.social">Bluesky</a>. I also have information about my OCs in <a href="/characters.html">My Characters</a>.
+                    And if you're interested, you can look at stuff I've programmed in <a href="/projects.html">My Projects</a>.
+                </p>
+                <p>
+                    If you wanna chat, send me a friend request on Discord (@eggrens) or DM me on Bluesky! :3
+                </p>
+            </section>
+            <section>
+                <h2>Stuff I Like</h2>
+                <p>Games I've been enjoying recently:</p>
+                <ul class="arrow-list">
+                    <li>The Binding of Isaac</li>
+                    <li>Disco Elysium</li>
+                    <li>Deadlock</li>
+                    <li>Overwatch</li>
+                </ul>
+                <p>My all-time favourite games (in no particular order):</p>
+                <ul class="arrow-list">
+                    <li>Ape Escape 3</li>
+                    <li>Sonic Riders (+ Zero Gravity)</li>
+                    <li>Team Fortress 2</li>
+                    <li>Garry's Mod</li>
+                    <li>Deltarune</li>
+                    <li>Portal 2</li>
+                    <li>The Sims 2 (DS)</li>
+                    <li>Quake Live</li>
+                    <li>Animal Crossing (New Leaf & New Horizons)</li>
+                </ul>
+                <p>My favourite birds:</p>
+                <ul class="arrow-list">
+                    <li>Corvids (crows, ravens, etc.)</li>
+                    <li>Jays (blue jays, Canada jays, Steller's jays, etc.)</li>
+                    <li>Mourning dove</li>
+                    <li>Red-winged blackbird</li>
+                    <li>European starling</li>
+                    <li>Black-capped chickadee</li>
+                    <li>Dark-eyed junco</li>
+                    <li>Gulls, herons and other shorebirds</li>
+                    <li>White-breasted nuthatch</li>
+                </ul>
+                <p>Programming languages I use/know:</p>
+                <ul class="arrow-list">
+                    <li>HTML/CSS + JavaScript (obviously)</li>
+                    <li>Ruby</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>C++</li>
+                    <li>SQL</li>
+                </ul>
+            </section>
+        </div>
+        <div class="signature">
+            <img src="/assets/images/userbars/endeavouros-userbar.png">
+            <img src="/assets/images/userbars/xubuntu-userbar.png">
+            <img src="/assets/images/userbars/rubyuser.png">
+            <img src="/assets/images/userbars/javauser.png">
+            <img src="/assets/images/userbars/PythonProgrammer.jpg">
+            <img src="/assets/images/userbars/firefoxuser.png">
+            <img src="/assets/images/userbars/Birds_lover.png">
+            <img src="/assets/images/userbars/h2ouser.png">
+            <img src="/assets/images/userbars/htmluser.gif">
+            <img src="/assets/images/userbars/internet_user.jpg">
+            <p class="sig-msg">
+                Want userbars? Find some at <a href="https://www.userbars.org">userbars.org</a> or make your own <a href="https://r9.pm/userbar_generator/">here</a> :3
+            </p>
+        </div>
+    </div>
+</div>
+
+<h1 class="update-log-header">
+    Update Log:
+</h1>
+<iframe src="/update_log.html" title="Update Log"></iframe>
+
+<script src="/assets/scripts/lib/luxon.min.js"></script>
+<script>
+    // Calculate age in years
+    var ageElement = document.getElementById("age");
+    var birthday = luxon.DateTime.fromISO('2004-09-08');
+    var diff = birthday.diffNow('years').toObject();
+    var years = Math.floor(Math.abs(diff['years']));
+    ageElement.innerText = years;
+</script>

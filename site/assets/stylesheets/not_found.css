@@ -1,0 +1,10 @@
+@import "main.css";
+
+main {
+    text-align: center;
+}
+
+.notfound-img {
+    display: block;
+    margin: auto;
+}

@@ -1,0 +1,96 @@
+@import "main.css";
+
+.characters {
+    text-align: center;
+    color: var(--light);
+    background: var(--grid);
+    border: solid 1px var(--tertiary);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.characters dt {
+    margin: 10px;
+}
+
+.characters dd {
+    margin: auto;
+}
+
+.icon {
+    height: 60px;
+    margin: 5px;
+}
+
+.command {
+    text-align: left;
+    margin-left: 14px;
+}
+
+.character-info {
+    background: var(--grid);
+    color: var(--light);
+    padding: 20px;
+    border: solid 1px var(--tertiary);
+    border-radius: 5px;
+}
+
+.character-details {
+    width: 600px;
+    word-wrap: break-word;
+}
+
+.character-details dt {
+    display: inline-block;
+}
+
+#name {
+    font-size: 20pt;
+    font-weight: bolder;
+    paint-order: stroke fill;
+    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-color: var(--tertiary);
+}
+
+table {
+    margin-top: 30px;
+    width: 100%;
+}
+
+td {
+    width: 33%;
+    padding-right: 5px;
+}
+
+tr:nth-child(even) td {
+    color: var(--link-hover);
+    padding-bottom: 20px;
+}
+
+em {
+    font-style: normal;
+    font-weight: bold;
+}
+
+.character-portrait {
+    height: 200px;
+    border-radius: 20px;
+}
+
+.character-flags {
+    list-style-type: none;
+    margin-right: 10px;
+}
+
+.character-bio {
+    width: 600px;
+    word-wrap: break-word;
+}
+
+.universe-info {
+    background-color: var(--primary);
+    border-radius: 5px;
+    border: 1px solid var(--tertiary);
+    padding: 10px;
+    margin-top: 20px;
+}

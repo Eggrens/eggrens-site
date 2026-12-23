@@ -1,0 +1,38 @@
+.image-delete {
+    margin-left: 30px;
+    background-color: palevioletred;
+    padding: 5px 7px;
+    border-radius: 20px;
+    border: 1px solid;
+}
+
+.image-delete:hover {
+    background-color: red;
+    cursor: pointer;
+}
+
+.forms {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-div {
+    width: 50vw;
+}
+
+.edit-submit {
+    width: fit-content;
+    padding: 10px;
+    height: 40px;
+    font-family: 'Hack';
+    font-weight: bold;
+    background-color: lightblue;
+    border: 1px solid;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.edit-submit:hover {
+    background-color: aqua;
+    cursor: pointer;
+}

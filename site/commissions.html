@@ -1,0 +1,96 @@
+---
+layout: default
+stylesheet: commissions
+title: Commission Info
+commission_status: closed
+---
+
+<div class="main-intro">
+  <h1>Commissions</h1>
+  <p>
+    Some information about commissioning me for art. :>
+  </p>
+  <p>
+    Please read the section at the bottom of the page for my terms, payment preference, the commission process, and contact information.
+  </p>
+</div>
+
+<div class="commission-status">
+  Commission Status: <span class="{{ page.commission_status }}">{{ page.commission_status | upcase }}</span>
+</div>
+
+{% for comm in site.data.comms %}
+  <div class="artwork-info">
+    <center>
+      <h2>{{ comm.name }} - <em>${{ comm.price }} CAD</em></h2>
+    </center>
+    <div class="example-list">
+      {% for example in comm.examples %}
+        <div class="example-container">
+          <img class="example" src="/assets/images/comms/{{ example }}">
+        </div>
+      {% endfor %}
+    </div>
+    <p class="comm-description">
+      {{ comm.desc }}
+    </p>
+  </div>
+{% endfor %}
+
+<div class="notes">
+  <section>
+    <h3>Some terms & stuff:</h3>
+    <ul class="arrow-list">
+      <li>I draw anthro furry characters. I could maybe do feral or Pok&eacute;mon, but they are not my expertise!</li>
+      <li>I use PayPal for payment. Give me an email and I'll send the invoice to you. Prices are in Canadian dollars.</li>
+      <li>I'll tell you if I'm uncomfortable drawing your commission idea. If you're unsure about it, please ask me directly :&rpar;</li>
+      <li>
+        I'll give you a refund if, for whatever reason, I'm unable to draw your commission anymore.
+        You can also ask for a refund if I haven't made any progress on your drawing for a long time.
+      </li>
+      <li>idk just be nice and have patience :&rpar; usually a typical drawing takes a couple days to complete</li>
+    </ul>
+  </section>
+  <section>
+    <h3>The process:</h3>
+    <ul class="arrow-list">
+      <li>
+        First, message me with which kind of drawing you'd like, and send some refs / images of your character. If you have a specific idea for the drawing and/or a background in mind,
+        let me know! You can even provide some reference images or moodboards for this if you'd like, it would help a lot :&rpar;
+        Or you can let me have creative freedom with it, up to you!
+      </li>
+      <li>
+        Once I have a good idea of what u want, I'll ask you for an email address to handle payment. If you're based in Canada, Interac e-Transfer is a good option if
+        you have online banking. Otherwise, I'll send you a PayPal invoice. I can't take any other forms of payment, sorry!
+      </li>
+      <li>
+        I'll send progress as I work on the art. Usually I'll send a rough sketch first, then a refined drawing w/ colour (no background), and finally the end result.
+        You can ask for changes along the way if you'd like! Any big changes can only be done when the drawing's in the rough sketch phase, though.
+      </li>
+      <li>
+        Once the drawing's done I'll send you a Google Drive link to download the .png file of it.
+        I'll post the drawing on my socials, but you can ask for it not to be posted if you wish. I'll double check with you before I post it, of course.
+        If you wanna post it yourself, go for it, but please credit me somewhere!
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h3>Contact:</h3>
+    <p>
+      Best way to contact me for commissions would be Bluesky. Currently, images can't be sent in Bluesky DMs yet, so there's two options on how to go about this:
+    </p>
+    <ul class="arrow-list">
+      <li>
+        Option A: Send me your Discord username so I can message you directly there. This is probably the best option, since it's easier for you to send
+        reference images and for me to send sketch updates this way.
+      </li>
+      <li>
+        Option B: If you don't have Discord, or don't want to use it, we can send images via CDN links (via Discord, Imgur, etc.). Those links don't always last, so we
+        have to make sure we see them. For sending references, you could also send links to Bluesky posts of your character, too.
+      </li>
+    </ul>
+    <p>
+      My Bluesky handle is "@eggrens.bsky.social" and my Discord is just "@eggrens", if you'd like to contact me. Thanks for reading the terms! :&rpar;
+    </p>
+  </section>
+</div>

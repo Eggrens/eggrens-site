@@ -1,0 +1,61 @@
+---
+layout: default
+stylesheet: monkey_team
+title: BTD6 Monkey Team Generator
+---
+<h1>BTD6 Monkey Team Generator</h1>
+<p>
+  This is a tool to generate Monkey Teams for BTD6 (a.k.a. the events that sometimes appear on a map and challenge you to only use the three listed towers for extra Monkey Money).
+</p>
+<p>
+  I made this because when me and my boyfriend play co-op, sometimes we wanna do a Monkey Team challenge just for fun on a map that doesn't have the event on it.
+</p>
+<p>
+  Click the "Generate" button to generate a random team. You can toggle "Pick random path" if you want a random Tier 5 upgrade path generated for each monkey too.
+</p>
+
+<div class="generator">
+  <div class="controls">
+    <input type="checkbox" id="pick-paths" name="pick-paths"/>
+    <label for="pick-paths">Pick random path</label>
+    <button id="generate" class="generate clickable">Generate</button>
+  </div>
+  <div class="team">
+      <table>
+          <tr class="monkey-portraits">
+              <td><img class="monkey-portrait" src="/assets/images/btd6/BTD6_bloon_Red.png" alt="No monkey selected"></td>
+              <td><img class="monkey-portrait" src="/assets/images/btd6/BTD6_bloon_Red.png" alt="No monkey selected"></td>
+              <td><img class="monkey-portrait" src="/assets/images/btd6/BTD6_bloon_Red.png" alt="No monkey selected"></td>
+          </tr>
+          <tr class="monkey-details">
+              <td>
+                  <ul class="monkey-info">
+                      <li class="monkey-name">No Monkey Selected</li>
+                      <li class="monkey-path">X-X-X</li>
+                      <li class="monkey-path-name">???</li>
+                  </ul>
+              </td>
+              <td>
+                  <ul class="monkey-info">
+                      <li class="monkey-name">No Monkey Selected</li>
+                      <li class="monkey-path">X-X-X</li>
+                      <li class="monkey-path-name">???</li>
+                  </ul>
+              </td>
+              <td>
+                  <ul class="monkey-info">
+                      <li class="monkey-name">No Monkey Selected</li>
+                      <li class="monkey-path">X-X-X</li>
+                      <li class="monkey-path-name">???</li>
+                  </ul>
+              </td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<div id="monkeys" hidden data-monkeys="{{ site.data.monkeys | jsonify | escape_once }}"></div>
+
+<p>All monkey portraits were sourced from <a href="https://bloonswiki.com">Blooncyclopedia</a>.</p>
+
+<script src="/assets/scripts/monkey-team.js"></script>

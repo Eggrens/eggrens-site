@@ -1,0 +1,21 @@
+- name: Two-thirds Coloured Sketch
+  price: 25
+  examples:
+    - comm-thigh-ex1.jpg
+    - comm-thigh-ex2.jpg
+    - comm-thigh-ex3.jpg
+    - comm-thigh-ex4.jpg
+  desc: |
+    Single character drawn from the thighs up (hence 'two-thirds'), with pencil outlines and flat colouring (maybe some colour blending, but no shading/lighting).
+    Character can have props n such. Background is a solid colour.
+
+- name: Fullbody w/ Background
+  price: 45
+  examples:
+    - comm-fullbody-ex1.jpg
+    - comm-fullbody-ex2.jpg
+    - comm-fullbody-ex3.jpg
+    - comm-fullbody-ex4.jpg
+  desc: |
+    Single character drawn with pencil outlines and flat colouring (maybe some colour blending, but no shading/lighting).
+    Character can have props n such, or be interacting with the background in some way. Backgrounds are usually painted, but I can do photos or other abstract backgrounds if u wish :>

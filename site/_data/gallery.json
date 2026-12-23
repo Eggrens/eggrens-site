@@ -1,0 +1,810 @@
+{
+  "updated": "2026-09-13",
+  "arts": [
+    {
+      "id": "0",
+      "title": "Ode (lounging)",
+      "date": "2023-04-28",
+      "tags": "oc ode",
+      "thumbnail": "0.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode_lounge.png",
+          "caption": "Ode casually lounging around"
+        },
+        {
+          "type": "image",
+          "file": "ode_lounge_goodra_onesie.png",
+          "caption": "Ode casually lounging around in his Goodra onesie"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Calx!",
+      "date": "2023-05-06",
+      "tags": "oc calx",
+      "thumbnail": "1.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "the_calx.png",
+          "caption": "Calx the Lynx-wolf hybrid"
+        },
+        {
+          "type": "image",
+          "file": "the_calx_normalshirt.png",
+          "caption": "Calx the Lynx-wolf hybrid (normal shirt)"
+        },
+        {
+          "type": "image",
+          "file": "the_calx_bartshirt.png",
+          "caption": "Calx the Lynx-wolf hybrid (bootleg shirt)"
+        },
+        {
+          "type": "image",
+          "file": "the_calx_skeletonshirt.png",
+          "caption": "Calx the Lynx-wolf hybrid (skeleton shirt)"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Rauru <3",
+      "date": "2023-05-29",
+      "tags": "fanart",
+      "thumbnail": "2.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "rauru-clo.png",
+          "caption": "Rauru my beloved"
+        },
+        {
+          "type": "image",
+          "file": "rauru-un.png",
+          "caption": "Rauru my beloved (unclothed teehee)"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Poly Pride",
+      "date": "2023-06-13",
+      "tags": "oc ameth fruity rey",
+      "thumbnail": "3.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "polypride.png",
+          "caption": "Happy Pride Month w/ Rey. Fruity and Ameth"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Nix the Protogen",
+      "date": "2023-06-25",
+      "tags": "oc nix",
+      "thumbnail": "4.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "nix.png",
+          "caption": "Nix the Protogen!"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Cy is eepy...",
+      "date": "2023-07-04",
+      "tags": "oc cy",
+      "thumbnail": "5.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "cy_yawn1.png",
+          "caption": "Cy's so eepy smh"
+        },
+        {
+          "type": "image",
+          "file": "cy_yawn2.png",
+          "caption": "Cy's so eepy smh (2)"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Arwe & Aether Beach Day!",
+      "date": "2023-07-15",
+      "tags": "oc arwe other",
+      "thumbnail": "6.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "arwe_aether_beach.png",
+          "caption": "Arwe n Aether chilling on the beach"
+        },
+        {
+          "type": "image",
+          "file": "arwe_aether_beach_alt.png",
+          "caption": "Arwe n Aether chilling on the beach (sunset edition)"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Perry in Fistful of Frags",
+      "date": "2023-07-19",
+      "tags": "oc perry",
+      "thumbnail": "7.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry_fistful_of_frags.png",
+          "caption": "Pass the whiskey."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Necuahual the Lemon Shark",
+      "date": "2023-07-29",
+      "tags": "oc nec",
+      "thumbnail": "8.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "necahual-clothed.png",
+          "caption": "Little character sheet for my lemon shark oc"
+        },
+        {
+          "type": "image",
+          "file": "necahual.png",
+          "caption": "Little character sheet for my lemon shark oc (unclothed)"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "woodland creatures",
+      "date": "2023-08-19",
+      "tags": "oc perry ode",
+      "thumbnail": "9.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry_ode_woodland1.png",
+          "caption": "Perry and Ode exploring a nature trail"
+        },
+        {
+          "type": "image",
+          "file": "perry_ode_woodland2.png",
+          "caption": "Perry and Ode exploring a nature trail (2)"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Some birds 4 you",
+      "date": "2023-08-27",
+      "tags": "oc lars other",
+      "thumbnail": "10.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "somebirds4you.png",
+          "caption": "some birds 4 you ft. Korr and Lars"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "goog the gieeg",
+      "date": "2023-08-30",
+      "tags": "oc other",
+      "thumbnail": "11.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "goog_gieeg.png",
+          "caption": "from my brief gieeg brainrot"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Capri",
+      "date": "2023-09-17",
+      "tags": "oc capri",
+      "thumbnail": "12.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "capri-astro.png",
+          "caption": "A complete redesign of an old goat character"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Perry's Ref",
+      "date": "2023-10-10",
+      "tags": "oc perry",
+      "thumbnail": "13.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry newref epsilon.png",
+          "caption": "character ref for my sona, Perry"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Ode's Ref",
+      "date": "2023-10-10",
+      "tags": "oc ode",
+      "thumbnail": "14.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode newref epsilon.png",
+          "caption": "character ref for my sona, Ode"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Were-deer",
+      "date": "2023-10-31",
+      "tags": "oc ode",
+      "thumbnail": "15.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode-weredeer1.png",
+          "caption": "What a horrible night to have a curse (curse of were-deer)"
+        },
+        {
+          "type": "image",
+          "file": "ode-weredeer2.png",
+          "caption": "A deer being a were-deer is like deer squared if you think about it"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Cameron!",
+      "date": "2023-11-24",
+      "tags": "gift",
+      "thumbnail": "16.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "cArn foppies.png",
+          "caption": "what the fops!"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Arwe's Redesign",
+      "date": "2023-12-07",
+      "tags": "oc arwe",
+      "thumbnail": "17.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "arwe renew.png",
+          "caption": "A redesign of my dragon character, Arwe"
+        },
+        {
+          "type": "image",
+          "file": "arwe renew clothed.png",
+          "caption": "Arwe's all dressed up for this beautiful evening"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "How to Read Dragon Script",
+      "date": "2023-12-21",
+      "tags": "oc arwe",
+      "thumbnail": "18.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "arwe speak.png",
+          "caption": "A little drawing teaching how to read Arwe's dialogue"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Cedar's Ref (for boyf)",
+      "date": "2024-01-14",
+      "tags": "gift",
+      "thumbnail": "19.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "cedar_ref.png",
+          "caption": "Ref I drew for my boyf's character, Cedar :3"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Perry & Ode doodle",
+      "date": "2024-01-29",
+      "tags": "oc perry ode",
+      "thumbnail": "20.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry-ode-guys.png",
+          "caption": "Some doodles of my sonas, Perry and Ode."
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Hanging out w/ beach dog Pepp",
+      "date": "2024-02-17",
+      "tags": "oc pepp",
+      "thumbnail": "21.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "big-pepp.png",
+          "caption": "Hanging out with beach dog Pepp as he excitedly shares little factoids with you"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "No Longer",
+      "date": "2024-03-10",
+      "tags": "painting perry",
+      "thumbnail": "22.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "no longer.png",
+          "caption": "What once was is no longer. I am who I am now."
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Mo Money UTY",
+      "date": "2024-04-07",
+      "tags": "fanart",
+      "thumbnail": "23.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "mo_money.png",
+          "caption": "Fanart of Mo Money from Undertale Yellow."
+        },
+        {
+          "type": "image",
+          "file": "mo_money_no_clothes.png",
+          "caption": "Fanart of Mo Money from Undertale Yellow (no clothes :3)."
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Lav the Dragon",
+      "date": "2024-04-17",
+      "tags": "oc lav",
+      "thumbnail": "24.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "lav.png",
+          "caption": "Lav!"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Gift for a maths creature",
+      "date": "2024-05-10",
+      "tags": "gift",
+      "thumbnail": "25.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "sil-book.png",
+          "caption": "Silicon resting underneath a tree, reading up on some math..."
+        },
+        {
+          "type": "image",
+          "file": "sil-book-no-armour.png",
+          "caption": "Silicon resting underneath a tree, reading up on some math... (no armour)"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Calx Redesign",
+      "date": "2024-05-24",
+      "tags": "oc calx",
+      "thumbnail": "26.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "calx_redesign_hmm.png",
+          "caption": "Concocted a new Calx."
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Arwe Slayyy",
+      "date": "2024-07-23",
+      "tags": "oc arwe",
+      "thumbnail": "27.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "slay-arwe.png",
+          "caption": "Doodle of Arwe slaying."
+        },
+        {
+          "type": "image",
+          "file": "slay-arwe-clothes.png",
+          "caption": "Doodle of Arwe slaying (with cool clothing)."
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Perry Geometry",
+      "date": "2024-09-01",
+      "tags": "oc perry",
+      "thumbnail": "28.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry-geometry.png",
+          "caption": "what if i was geometry? would you measure my angles and calculate my area"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Ode Side Profile",
+      "date": "2024-09-13",
+      "tags": "oc ode",
+      "thumbnail": "29.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode-side-profile.png",
+          "caption": "A side profile practice doodle featuring Ode."
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Ruby (for avalivore on twt)",
+      "date": "2024-09-22",
+      "tags": "gift",
+      "thumbnail": "30.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "gray-ruby.png",
+          "caption": "Drawing of avalivore's dragon, Ruby c:"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "title": "Back on my Gay Shit",
+      "date": "2024-10-06",
+      "tags": "oc other perry",
+      "thumbnail": "31.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "back-on-my-gay.png",
+          "caption": "A late night doodle of a creature of unknown species, but it's really homosexual lol"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "title": "Nix's Changelog",
+      "date": "2024-12-08",
+      "tags": "oc nix",
+      "thumbnail": "32.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "nix-changelog.png",
+          "caption": "Nix just got updated, check out their changes!"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "title": "Resting w/ Rauru",
+      "date": "2025-02-17",
+      "tags": "fanart perry",
+      "thumbnail": "33.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "rauru-rest-1.png",
+          "caption": "Rauru invites you to rest with him on this beautiful evening."
+        },
+        {
+          "type": "image",
+          "file": "rauru-rest-2.png",
+          "caption": "It seems Perry had a different idea for resting. :3"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "title": "me and foppy , forest companions <3",
+      "date": "2025-05-15",
+      "tags": "gift perry",
+      "thumbnail": "34.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "foppyperry-companions.png",
+          "caption": "my sona Perry and boyf's sona Foppy chillin and being soo cool,, and also there's fruits and flowers"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "Ocean of Subconscious",
+      "date": "2025-06-03",
+      "tags": "painting perry",
+      "thumbnail": "35.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ocean-of-subconscious.png",
+          "caption": "Inspired by a weird, surreal dream I had; a black rock surrounded by ocean waves ,, also in bisexual colours for pride"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "title": "Ode + Foppy in the Dark World",
+      "date": "2025-06-28",
+      "tags": "oc fanart gift ode",
+      "thumbnail": "36.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode-darkworld.png",
+          "caption": "what if ode was in the dark world ? i think he would look like this"
+        },
+        {
+          "type": "image",
+          "file": "foppy-darkworld.png",
+          "caption": "and what if foppy (boyf's sona) was too ? he'd look like that"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "title": "Artfight 2025",
+      "date": "2025-08-01",
+      "tags": "gift",
+      "thumbnail": "37.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "timbertoast-timber.png",
+          "caption": "the moof - revenge for timbertoast"
+        },
+        {
+          "type": "image",
+          "file": "avaligray-skipper.png",
+          "caption": "long avali - friendly fire against avaligray"
+        },
+        {
+          "type": "image",
+          "file": "thatflyingfurry-cornflower.png",
+          "caption": "playstation donkey - revenge against thatflyingfurry"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "title": "Mount Amazing",
+      "date": "2024-03-23",
+      "tags": "fanart perry",
+      "thumbnail": "38.jpg",
+      "images": [
+        {
+          "type": "anim",
+          "file": "perry-mount-amazing.webp",
+          "caption": "Perry chilling in Mount Amazing, a level in Ape Escape 3, holding a 10-coin star"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "title": "Ode Swag",
+      "date": "2025-09-25",
+      "tags": "oc ode",
+      "thumbnail": "39.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "ode-swag.png",
+          "caption": "ode's new swag ... his coveted ThatGuyWithTheGlasses.ca ring"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "title": "Sleepy Perry",
+      "date": "2025-11-01",
+      "tags": "oc perry",
+      "thumbnail": "40.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry-sleepy.png",
+          "caption": "hi i'm bird and i'm sleepyyy,,,, "
+        },
+        {
+          "type": "anim",
+          "file": "perry-sleepy-goodnight.webp",
+          "caption": "goodnight sleepy bird,, rest up for daylight savings"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "title": "Flywrench",
+      "date": "2026-01-15",
+      "tags": "oc perry fanart",
+      "thumbnail": "41.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry-flywrench.png",
+          "caption": "EVERYONE WAS WHO NOW IS PRESENT! INCLUDING YOU, BIRD!!"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "title": "Deja Vu Canals",
+      "date": "2026-02-22",
+      "tags": "fanart",
+      "thumbnail": "42.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "blinx-chill.png",
+          "caption": "blinx, your game may be difficult, but i'm still charmed so much by you,,,"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "title": "Berries World",
+      "date": "2025-05-31",
+      "tags": "misc",
+      "thumbnail": "43.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "berriesworld.png",
+          "caption": "my new sociale media : berries world"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "title": "Gay Curcus",
+      "date": "2023-10-20",
+      "tags": "fanart",
+      "thumbnail": "44.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "the jax.png",
+          "caption": "i hate him <3"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "title": "Painting Practice",
+      "date": "2025-01-23",
+      "tags": "oc perry",
+      "thumbnail": "45.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "paint-glass-practice.png",
+          "caption": "painting practice (with my awesome green glass .) ."
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "title": "SOUNDTRACK FOR THE 21st CENTURY",
+      "date": "2026-06-14",
+      "tags": "oc perry ode",
+      "thumbnail": "47.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "perry-stratosphere.png",
+          "caption": "inspired by strictly digital's atmosphere: deeper drum and bass albums"
+        },
+        {
+          "type": "image",
+          "file": "ode-stratosphere.png",
+          "caption": "inspired by strictly digital's atmosphere: deeper drum and bass albums"
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "title": "Artfight 2026",
+      "date": "2026-08-02",
+      "tags": "gift",
+      "thumbnail": "48.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "thatflyingfurry-thierry.png",
+          "caption": "sending mail by dragon - attack for thatflyingfurry"
+        },
+        {
+          "type": "image",
+          "file": "disvain-disvain-sea-otter.png",
+          "caption": "otter across water - attack for disvain"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "title": "Loving My Foppy",
+      "date": "2026-08-07",
+      "tags": "gift perry",
+      "thumbnail": "49.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "fem-foppy.png",
+          "caption": "my foppy has changed, it's cool and i love her so much :3"
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "title": "Fruity Hike",
+      "date": "2026-09-13",
+      "tags": "oc fruity",
+      "thumbnail": "50.jpg",
+      "images": [
+        {
+          "type": "image",
+          "file": "fruity-rock.png",
+          "caption": "fruity, u should not be hiking in flip flops , but whatever. ur looking pretty here"
+        }
+      ]
+    }
+  ]
+}
