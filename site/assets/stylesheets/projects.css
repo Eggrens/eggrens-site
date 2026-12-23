@@ -31,6 +31,7 @@
     vertical-align: top;
     border: 2px solid var(--tertiary);
     border-radius: 5px;
+    background-color: var(--secondary);
 }
 
 .project-heading {

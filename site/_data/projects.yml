@@ -21,3 +21,9 @@
   link: /other/monkey_team_generator.html
   link_label: Go To
   desc: A little tool to generate Monkey Teams for BTD6. It's on this very website!
+
+- name: My Website
+  icon: /assets/images/projects/Neocities_logo.png
+  link: https://github.com/Eggrens/eggrens-site
+  link_label: GitHub
+  desc: Come see the code for this website and my art uploading tool!
